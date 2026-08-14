@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   TEST EVENTS — Foto & Video pentru evenimente
+   MOMENTUM — Mai mult decât o amintire · Foto & Video pentru evenimente
    Identitate proprie: fundal ivoriu cald + accent burgund,
    doar ușor inspirat din stilul serif elegant al site-ului de referință.
    ═══════════════════════════════════════════════════════════════ */
@@ -80,8 +80,18 @@ section { padding: clamp(4.5rem, 9vw, 7rem) clamp(1.25rem, 6vw, 6rem); }
   box-shadow: var(--shadow-soft);
   padding-top: 0.8rem; padding-bottom: 0.8rem;
 }
-.logo-text { font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.22em; font-weight: 600; }
+.nav-logo { display: inline-flex; flex-direction: column; gap: 0.1rem; }
+.logo-text {
+  font-family: var(--font-display); font-size: 1.4rem; letter-spacing: 0.24em; font-weight: 600;
+  line-height: 1;
+}
 .logo-accent { color: var(--wine); }
+.logo-tagline {
+  font-size: 0.56rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--ink-soft); line-height: 1; opacity: 0.85;
+  padding-left: 0.15em;
+}
+.footer-brand .logo-tagline { margin-top: 0.35rem; display: block; }
 .nav-menu { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2.1rem); }
 .nav-link {
   font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase;
@@ -358,7 +368,8 @@ section { padding: clamp(4.5rem, 9vw, 7rem) clamp(1.25rem, 6vw, 6rem); }
 .call-number {
   display: block; margin: 2rem auto 0.4rem;
   font-family: var(--font-display); font-weight: 600;
-  font-size: clamp(2.2rem, 5.5vw, 3.4rem); line-height: 1; color: var(--wine);
+  font-size: clamp(1.4rem, 4.4vw, 2.9rem); line-height: 1.15; color: var(--wine);
+  word-break: break-word; max-width: 100%;
   transition: color var(--trans);
 }
 .call-number:hover { color: var(--wine-deep); }
@@ -406,6 +417,7 @@ footer { background: var(--ivory-deep); border-top: 1px solid var(--line); paddi
   .nav-menu.open { opacity: 1; pointer-events: auto; z-index: 999; }
   .nav-menu .nav-link { font-size: 1rem; }
   .nav-toggle { display: block; z-index: 1001; }
+  #navbar .logo-tagline { display: none; }
   .footer-inner { grid-template-columns: 1fr; }
 }
 
@@ -536,3 +548,47 @@ footer { background: var(--ivory-deep); border-top: 1px solid var(--line); paddi
   background-image: url('assets/miri-fundal.jpg');
   background-position: center 30%;
 }
+
+/* ── REȚELE SOCIALE ──────────────────────────────────────────────── */
+.socials { display: flex; flex-direction: column; gap: 0.55rem; }
+.socials--center {
+  flex-direction: row; justify-content: center; flex-wrap: wrap;
+  gap: 0.7rem; margin: 0 0 2rem;
+}
+.social {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  color: var(--ink-soft); font-size: 0.9rem;
+  transition: color var(--trans);
+}
+.social svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.social:hover { color: var(--wine); }
+.socials--center .social {
+  border: 1px solid var(--line); border-radius: var(--radius-pill);
+  padding: 0.5rem 1.05rem; font-size: 0.82rem;
+  transition: color var(--trans), border-color var(--trans), background var(--trans);
+}
+.socials--center .social:hover { border-color: var(--wine); background: var(--wine-tint); }
+
+/* footerul are acum 4 coloane */
+.footer-inner { grid-template-columns: 1.8fr 1fr 1.2fr 1fr; }
+@media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr; } }
+
+/* ── Pachet Premium — cununii la biserică ────────────────────────── */
+.price-card--premium .card-media__bg {
+  background-image: url('assets/biserica-fundal.jpg');
+  background-position: center 38%;
+  filter: blur(3px) saturate(0.75) brightness(1.35) contrast(0.9);
+}
+.price-card--premium .card-media__scrim {
+  background:
+    linear-gradient(180deg,
+      rgba(250,247,242,0.20) 0%,
+      rgba(250,247,242,0.50) 38%,
+      rgba(255,255,255,0.93) 72%,
+      var(--paper) 90%);
+}
+.price-card--premium .card-media__cut { width: 98%; bottom: 3.1rem; }
+/* badge-ul „Cel mai complet" trebuie să rămână peste fotografie */
+.price-card--premium .price-badge { z-index: 3; }
+/* rama respectă bordura mai groasă a cardului evidențiat */
+.price-card--featured .card-media__frame { border-radius: 14px 14px 0 0; }

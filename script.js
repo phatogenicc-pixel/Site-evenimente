@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   TEST EVENTS — JavaScript minimal
+   MOMENTUM — JavaScript minimal
    Navbar + meniu mobil + reveal la scroll (fără biblioteci externe)
    ═══════════════════════════════════════════════════════════════ */
 

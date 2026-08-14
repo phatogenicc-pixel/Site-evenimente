@@ -1,6 +1,6 @@
-# TEST EVENTS — site static de prezentare servicii evenimente
+# MOMENTUM — Mai mult decât o amintire
 
-Site demonstrativ (nume provizoriu "TEST EVENTS") pentru servicii foto & video la
+Site de prezentare pentru MOMENTUM — servicii foto & video la
 nunți, botezuri și alte evenimente. Design propriu: fundal ivoriu cald cu accent
 burgund, doar ușor inspirat de stilul elegant al site-ului de referință
 (fonturile serif și animațiile discrete la scroll).
@@ -15,13 +15,14 @@ Deschide `index.html` direct în browser — nu are nevoie de server sau backend
 - `fonts/` — fonturi variabile self-hosted
 
 ## Personalizare rapidă
-- Numărul de telefon: caută "+40700000000" și "+40 700 000 000" în index.html și înlocuiește peste tot.
-- Numele site-ului: caută "TEST EVENTS".
+- Adresa de email: caută "contact@momentum2026.ro" în index.html și înlocuiește peste tot.
+- Numele și sloganul: caută "MOMENTUM" și "Mai mult decât o amintire" în index.html.
 - Prețurile/pachetele: secțiunea `<section id="pachete">`.
 - Culorile: variabilele --wine și --ivory din style.css.
 
 ## Fotografii (assets/)
 - `assets/familie-fundal.jpg` + `familie-decupat.webp`/`.png` — „Pachet Standard"
+- `assets/biserica-fundal.jpg` + `cununii-decupat.webp`/`.png` — „Pachet Premium"
 - `assets/miri-fundal.jpg` + `miri-decupat.webp`/`.png` — „Pachet Standard Plus" (nuntă)
 
 Fiecare card cu poză are două straturi: banda de fundal (`--fundal`) și subiectul
@@ -48,3 +49,13 @@ decupat cu fundal transparent (`--decupat`), care se apropie la hover.
 
 Notă: la hover se animează doar `transform` (accelerat de placa video), nu `blur` sau
 `drop-shadow` — de aceea mișcarea rămâne fluidă chiar și pe laptopuri mai slabe.
+
+## Rețele sociale
+Linkurile de Instagram și TikTok apar în footer și în secțiunea de rezervare.
+Se schimbă căutând `instagram.com/momentum2026.ro` și `tiktok.com/@momentum2026.ro`
+în index.html (patru locuri în total).
+
+## Contact
+Site-ul folosește doar email — nu apare niciun număr de telefon. Toate butoanele
+deschid clientul de mail al vizitatorului (`mailto:`). Dacă vrei să adaugi și telefon
+mai târziu, se pun linkuri `tel:` lângă cele de email.
